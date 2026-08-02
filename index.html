@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Will Lee - 个人主页 | Personal Website">
+    <meta name="keywords" content="Will Lee, developer, portfolio, blog">
+    <meta property="og:title" content="Will Lee">
+    <meta property="og:description" content="个人主页 | Personal Website">
+    <meta property="og:type" content="website">
+    <title data-i18n="site_title">Will Lee</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- ==================== Loading Screen ==================== -->
+    <div id="loader" class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- ==================== Navigation ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">&lt;Will.Lee /&gt;</a>
+            <div class="nav-links" id="navLinks">
+                <a href="#hero" class="nav-link active" data-i18n="nav_home">首页</a>
+                <a href="#about" class="nav-link" data-i18n="nav_about">关于</a>
+                <a href="#skills" class="nav-link" data-i18n="nav_skills">技能</a>
+                <a href="#projects" class="nav-link" data-i18n="nav_projects">项目</a>
+                <a href="#experience" class="nav-link" data-i18n="nav_experience">经历</a>
+                <a href="#blog" class="nav-link" data-i18n="nav_blog">博客</a>
+                <a href="#contact" class="nav-link" data-i18n="nav_contact">联系</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+                    <span id="langLabel">EN</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== Hero Section ==================== -->
+    <section id="hero" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-avatar" data-aos="zoom-in" data-aos-duration="1000">
+                <div class="avatar-wrapper">
+                    <img src="https://avatars.githubusercontent.com/u/1?v=4" alt="Will Lee" class="avatar-img" id="avatarImg">
+                    <div class="avatar-ring"></div>
+                </div>
+            </div>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                <span class="greeting" data-i18n="hero_greeting">你好，我是</span>
+                <span class="name">Will Lee</span>
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="400">
+                <span class="typed-text" id="typedText"></span>
+                <span class="cursor">&nbsp;</span>
+            </p>
+            <p class="hero-desc" data-aos="fade-up" data-aos-delay="500" data-i18n="hero_desc">
+                热爱技术与创造，专注于构建优雅的数字产品
+            </p>
+            <div class="hero-disclaimer" data-aos="fade-up" data-aos-delay="550">
+                <span data-i18n="disclaimer">⚠️ 用于个人网页测试，内容纯属虚构</span>
+            </div>
+            <div class="hero-actions" data-aos="fade-up" data-aos-delay="600">
+                <a href="#projects" class="btn btn-primary" data-i18n="hero_view_work">查看作品</a>
+                <a href="#contact" class="btn btn-outline" data-i18n="hero_contact">联系我</a>
+            </div>
+            <div class="hero-social" data-aos="fade-up" data-aos-delay="700">
+                <a href="https://github.com/will-lee56" target="_blank" class="social-link" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" target="_blank" class="social-link" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" target="_blank" class="social-link" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" target="_blank" class="social-link" aria-label="Blog">
+                    <i class="fas fa-blog"></i>
+                </a>
+                <a href="mailto:will-lee56@users.noreply.github.com" class="social-link" aria-label="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator" data-aos="fade" data-aos-delay="1000">
+            <span data-i18n="scroll_down">向下滚动</span>
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== About Section ==================== -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up" data-i18n="about_title">关于我</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100" data-i18n="about_subtitle">了解我的故事</p>
+            <div class="about-grid">
+                <div class="about-text" data-aos="fade-right">
+                    <h3 data-i18n="about_heading">👋 嗨，我是 Will Lee</h3>
+                    <p data-i18n="about_p1">
+                        一名充满热情的全栈开发者，专注于 Web 技术、开源项目和创造性数字体验。
+                        我相信代码不仅是解决问题的工具，更是表达创意的媒介。
+                    </p>
+                    <p data-i18n="about_p2">
+                        从用户体验到后端架构，我总是追求简洁、高效、优雅的解决方案。
+                        工作之余，我喜欢撰写技术博客、参与开源社区，以及探索新的技术领域。
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" id="statYears">0</span>
+                            <span class="stat-label" data-i18n="about_stat_years">年经验</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="statProjects">0</span>
+                            <span class="stat-label" data-i18n="about_stat_projects">个项目</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="statCommits">0</span>
+                            <span class="stat-label" data-i18n="about_stat_commits">次提交</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image" data-aos="fade-left">
+                    <div class="about-img-wrapper">
+                        <div class="about-img-placeholder">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Skills Section ==================== -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up" data-i18n="skills_title">技能栈</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100" data-i18n="skills_subtitle">我的技术能力</p>
+            <div class="skills-grid" id="skillsGrid">
+                <!-- Skills injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Projects Section ==================== -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up" data-i18n="projects_title">项目作品</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100" data-i18n="projects_subtitle">我的代表作</p>
+            <div class="project-filters" data-aos="fade-up" data-aos-delay="200">
+                <button class="filter-btn active" data-filter="all" data-i18n="filter_all">全部</button>
+                <button class="filter-btn" data-filter="web" data-i18n="filter_web">Web</button>
+                <button class="filter-btn" data-filter="tool" data-i18n="filter_tool">工具</button>
+                <button class="filter-btn" data-filter="ai" data-i18n="filter_ai">AI</button>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Projects injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Experience Section ==================== -->
+    <section id="experience" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up" data-i18n="experience_title">工作经历</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100" data-i18n="experience_subtitle">我的职业旅程</p>
+            <div class="timeline" id="timeline">
+                <!-- Timeline items injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Blog Section ==================== -->
+    <section id="blog" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up" data-i18n="blog_title">博客文章</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100" data-i18n="blog_subtitle">技术分享与思考</p>
+            <div class="blog-search" data-aos="fade-up" data-aos-delay="200">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="blogSearch" placeholder="搜索文章..." data-i18n-placeholder="blog_search_placeholder">
+                </div>
+                <div class="blog-tags" id="blogTags">
+                    <!-- Tags injected by JS -->
+                </div>
+            </div>
+            <div class="blog-grid" id="blogGrid">
+                <!-- Blog posts injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Contact Section ==================== -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up" data-i18n="contact_title">联系我</h2>
+            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100" data-i18n="contact_subtitle">随时欢迎交流</p>
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-i18n="contact_email">邮箱</h4>
+                            <p>will-lee56@users.noreply.github.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <p>github.com/will-lee56</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-i18n="contact_location">位置</h4>
+                            <p data-i18n="contact_location_val">中国 · 北京</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" data-aos="fade-left">
+                    <input type="text" id="formName" placeholder="你的名字" data-i18n-placeholder="form_name" required>
+                    <input type="email" id="formEmail" placeholder="你的邮箱" data-i18n-placeholder="form_email" required>
+                    <input type="text" id="formSubject" placeholder="主题" data-i18n-placeholder="form_subject">
+                    <textarea id="formMessage" rows="5" placeholder="留言内容..." data-i18n-placeholder="form_message" required></textarea>
+                    <button type="submit" class="btn btn-primary" data-i18n="form_send">
+                        <i class="fas fa-paper-plane"></i> 发送消息
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== Footer ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="footer-logo">&lt;Will.Lee /&gt;</span>
+                    <p data-i18n="footer_tagline">用代码改变世界，一次一个提交。</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#hero" data-i18n="nav_home">首页</a>
+                    <a href="#about" data-i18n="nav_about">关于</a>
+                    <a href="#projects" data-i18n="nav_projects">项目</a>
+                    <a href="#blog" data-i18n="nav_blog">博客</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/will-lee56" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span id="footerYear">2026</span> Will Lee.
+                    <span data-i18n="footer_rights">保留所有权利。</span>
+                    <span class="visitor-count">
+                        <i class="fas fa-eye"></i>
+                        <span id="visitorCount">0</span>
+                        <span data-i18n="visits">次访问</span>
+                    </span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== Back to Top ==================== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ==================== Scripts ==================== -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/data/translations.js"></script>
+    <script src="assets/data/blog.js"></script>
+    <script src="assets/data/content.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
